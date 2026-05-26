@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Ashrika Turns 8">
+    <meta property="og:description" content="A magical birthday celebration - You're Invited!">
+    <meta property="og:image" content="images/ashrika.jpg">
+    <title>Ashrika Turns 8 - Birthday Invitation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music Toggle -->
+    <div class="music-toggle">
+        <button id="musicBtn" title="Toggle Music">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Opening Popup -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-content">
+            <div class="popup-text">
+                <h1>You're Invited!</h1>
+                <p>to a magical celebration</p>
+                <button class="popup-btn" id="popupBtn">Let's Go!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Animation -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-image-wrapper">
+                <img src="images/ashrika.jpg" alt="Ashrika" class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-text">
+                <h1 class="title">Ashrika Turns <span class="number">8</span></h1>
+                <p class="subtitle">A Magical Birthday Celebration</p>
+            </div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section class="countdown-section">
+            <h2>Time Until the Big Day!</h2>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <div class="countdown-value" id="days">0</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="hours">0</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="minutes">0</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="seconds">0</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details -->
+        <section class="event-details">
+            <h2>Celebration Details</h2>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <i class="fas fa-calendar-days"></i>
+                    <h3>Date</h3>
+                    <p>June 4, 2026</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Time</h3>
+                    <p>5:00 PM - 8:00 PM</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-location-dot"></i>
+                    <h3>Venue</h3>
+                    <p>Home</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Treats</h3>
+                    <p>Entree and Main Course</p>
+                </div>
+            </div>
+
+            <!-- Google Maps Button -->
+            <div class="map-section">
+                <a href="https://www.google.com/maps/place/4+Degraves+Cres,+Wanniassa+ACT+2903/@-35.3972573,149.0790102,16z/data=!4m6!3m5!1s0x6b17b56a3175c9e1:0x1986434ee6a51135!8m2!3d-35.3972786!4d149.0788284!16s%2Fg%2F11c269gbk5?entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-btn">
+                    <i class="fas fa-map-location-dot"></i> View on Google Maps
+                </a>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="rsvp-section">
+            <h2>RSVP</h2>
+            <p>Please let us know if you'll be celebrating with us!</p>
+            <div class="rsvp-buttons">
+                <a href="https://wa.me/610410826241?text=I%20will%20attend%20Ashrika's%208th%20Birthday%20Party%20on%20June%204%2C%202026!" 
+                   target="_blank" class="rsvp-btn rsvp-yes">
+                    <i class="fab fa-whatsapp"></i> I'll Be There!
+                </a>
+                <a href="mailto:panthiln@gmail.com?subject=Ashrika's%20Birthday%20RSVP&body=I%20will%20attend%20Ashrika's%208th%20Birthday%20Party%20on%20June%204%2C%202026!" 
+                   class="rsvp-btn rsvp-email">
+                    <i class="fas fa-envelope"></i> Email RSVP
+                </a>
+            </div>
+        </section>
+
+        <!-- Blessings & Messages -->
+        <section class="blessings-section">
+            <h2>Blessings & Birthday Wishes</h2>
+            <div class="blessings-container">
+                <div class="blessing-card">
+                    <p class="blessing-text">May your 8th year be filled with joy, laughter, and endless magical moments!</p>
+                    <p class="blessing-author">- Family & Friends</p>
+                </div>
+                <div class="blessing-card">
+                    <p class="blessing-text">Here's to another year of dreams, adventures, and beautiful memories!</p>
+                    <p class="blessing-author">- With Love</p>
+                </div>
+                <div class="blessing-card">
+                    <p class="blessing-text">Wishing you a birthday as special as you are, Ashrika!</p>
+                    <p class="blessing-author">- Everyone</p>
+                </div>
+                <div class="blessing-card add-message" id="addMessageCard">
+                    <div class="add-message-content">
+                        <i class="fas fa-plus"></i>
+                        <p>Add Your Wishes</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Message Form (Hidden by default) -->
+            <div class="message-form-wrapper" id="messageFormWrapper">
+                <form class="message-form" id="messageForm">
+                    <input type="text" id="visitorName" placeholder="Your Name" required>
+                    <textarea id="visitorMessage" placeholder="Your Birthday Message" required></textarea>
+                    <button type="submit" class="submit-btn">Send Wishes</button>
+                    <button type="button" class="cancel-btn" id="cancelBtn">Cancel</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Floating Balloons -->
+        <div class="balloons">
+            <div class="balloon balloon-1"></div>
+            <div class="balloon balloon-2"></div>
+            <div class="balloon balloon-3"></div>
+            <div class="balloon balloon-4"></div>
+            <div class="balloon balloon-5"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Join us in celebrating Ashrika's 8th Birthday! 🎂✨</p>
+        <p class="share-text">Share with friends on WhatsApp and Social Media</p>
+    </footer>
+
+    <!-- Audio Element (Hidden) -->
+    <audio id="birthdayMusic" loop>
+        <source src="images/birthday-song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

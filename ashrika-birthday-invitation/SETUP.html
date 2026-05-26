@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashrika Birthday - Setup Instructions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2D5016 0%, #4A7C2C 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #2D5016;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        .step {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 4px solid #D4AF37;
+            border-radius: 8px;
+        }
+        .step h2 {
+            color: #2D5016;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        .step p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #D4AF37;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #2D5016 0%, #4A7C2C 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.3);
+        }
+        .warning {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            color: #856404;
+        }
+        .success {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            color: #155724;
+        }
+        .file-structure {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 0.9rem;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        li {
+            margin: 8px 0;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎂 Ashrika Turns 8</h1>
+        <p class="subtitle">Birthday Invitation Website - Quick Setup</p>
+
+        <div class="success">
+            ✅ All files have been created successfully!
+        </div>
+
+        <div class="step">
+            <h2>📁 Current File Structure</h2>
+            <div class="file-structure">
+ashrika-birthday-invitation/
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── images/
+    └── (images folder - needs ashrika.jpg)
+            </div>
+        </div>
+
+        <div class="step">
+            <h2>Step 1: Add Ashrika's Photo</h2>
+            <p>You provided a beautiful photo of Ashrika. Here's how to add it:</p>
+            <ul>
+                <li><strong>Copy the photo file</strong> to the <code>images/</code> folder</li>
+                <li><strong>Rename it to:</strong> <code>ashrika.jpg</code></li>
+                <li><strong>Alternative:</strong> If using PNG, name it <code>ashrika.png</code> and update the HTML</li>
+            </ul>
+            <div class="warning">
+                ⚠️ The image must be in the <code>images/</code> folder with the correct name for it to display!
+            </div>
+        </div>
+
+        <div class="step">
+            <h2>Step 2: Open the Website</h2>
+            <ul>
+                <li>Navigate to the <code>ashrika-birthday-invitation</code> folder</li>
+                <li>Double-click <code>index.html</code> to open in your default browser</li>
+                <li>Or right-click → Open with → Choose your preferred browser</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>Step 3: Test All Features</h2>
+            <ul>
+                <li>✅ Opening popup appears</li>
+                <li>✅ Countdown timer updates</li>
+                <li>✅ Floating balloons animate</li>
+                <li>✅ Confetti appears on clicks</li>
+                <li>✅ Music button toggles music (top-right corner)</li>
+                <li>✅ RSVP buttons work</li>
+                <li>✅ Add message form functions</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>Step 4: Customize (Optional)</h2>
+            <p><strong>Change Event Details:</strong> Edit in <code>index.html</code></p>
+            <ul>
+                <li>Date, time, venue (currently set for June 4, 2026)</li>
+                <li>Google Maps location link</li>
+                <li>Blessing messages</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Change Colors:</strong> Edit in <code>style.css</code></p>
+            <ul>
+                <li>Update CSS variables at the top</li>
+                <li>Current: Gold (#D4AF37) + Green (#2D5016)</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>Step 5: Share It!</h2>
+            <p>Once ready, share the website:</p>
+            <ul>
+                <li>📱 Share the <code>index.html</code> file directly</li>
+                <li>💬 Share via WhatsApp - use the "I'll Be There" button</li>
+                <li>📧 Email the link or file</li>
+                <li>📸 Share on social media with WhatsApp button</li>
+                <li>✨ Create a WhatsApp status with the link</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>💡 Pro Tips</h2>
+            <ul>
+                <li><strong>Mobile Preview:</strong> Test on your phone before sharing</li>
+                <li><strong>Image Quality:</strong> Use high-resolution photo for best display</li>
+                <li><strong>Messages Saved:</strong> Birthday wishes are saved in browser storage</li>
+                <li><strong>Works Offline:</strong> Website works without internet (except Google Maps)</li>
+                <li><strong>No Installation:</strong> Just open HTML file - no downloads or installation needed!</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>🆘 Troubleshooting</h2>
+            
+            <p><strong>Image not showing?</strong></p>
+            <ul>
+                <li>Make sure file is named exactly <code>ashrika.jpg</code></li>
+                <li>Check it's in the <code>images/</code> folder</li>
+                <li>Verify image format is JPG or PNG</li>
+            </ul>
+
+            <p style="margin-top: 15px;"><strong>Music not playing?</strong></p>
+            <ul>
+                <li>Click the music button in top-right corner</li>
+                <li>Check browser audio permissions</li>
+                <li>Ensure internet connection for music streaming</li>
+            </ul>
+
+            <p style="margin-top: 15px;"><strong>Website looks different on mobile?</strong></p>
+            <ul>
+                <li>This is normal! It's responsive design</li>
+                <li>All features work on mobile devices</li>
+                <li>Great for WhatsApp sharing</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>📝 Important Notes</h2>
+            <ul>
+                <li>All files are self-contained - just HTML, CSS, and JavaScript</li>
+                <li>No server, database, or installation required</li>
+                <li>Birthday wishes are saved locally in browser (not on any server)</li>
+                <li>Music streams from web (requires internet)</li>
+                <li>Google Maps link requires internet</li>
+            </ul>
+        </div>
+
+        <div class="success">
+            ✨ Your birthday invitation website is ready to use!
+            <p style="margin-top: 10px; font-size: 0.95rem;">Just add the photo, open the HTML file, and start celebrating! 🎉</p>
+        </div>
+
+        <p style="text-align: center; margin-top: 30px; color: #666; font-size: 0.9rem;">
+            For more details, check <code>README.md</code> in the project folder
+        </p>
+    </div>
+</body>
+</html>
